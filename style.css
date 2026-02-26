@@ -1,0 +1,73 @@
+body { 
+background-color: #d8c6ed;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+color: #2e124f;}
+.businesscard {
+    width: 600px;
+   margin: 0 auto;
+   text-align: center;
+   border: none;
+   padding: 10px 5px;
+   border-radius: 20px;
+   box-shadow: rgba(163, 105, 225, 0.355) 0px 30px 60px -12px inset, rgba(127, 49, 191, 0.518) 0px 18px 36px -18px inset; 
+   padding: 10px 10px 30px 20px;  
+   font-family:"Noto Sans", sans-serif ;
+}
+h1 { 
+font-family: "Tiny5",sans-serif;}
+.tiny5-regular {
+  font-family: "Tiny5", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.noto-sans-cardie {
+  font-family: "Noto Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+a { text-decoration: none;}
+button:hover { background-color: #8a61b9e4;
+}
+button  { padding: 10px 10px; transition: 0.3s;
+border: none;
+border-radius: 15px;
+background-color: #2e124f;
+margin-right:15px;color: #d8c6ed;
+}
+button a {}
+.hover-underline-animation {
+  display: inline-block;
+  position: relative;
+}
+
+.hover-underline-animation::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color:#2e124f;
+  transition: transform 0.25s ease-out;
+}
+
+.hover-underline-animation:hover::after {
+  transform: scaleX(1);
+}
+
+.hover-underline-animation.left::after {
+  transform-origin: bottom right;
+}
+
+.hover-underline-animation.left:hover::after {
+  transform-origin: bottom left;
+}
+
+
+
+
